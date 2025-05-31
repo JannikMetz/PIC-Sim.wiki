@@ -124,7 +124,7 @@ The third block, bottom right, displays the loaded LST file. Breakpoints can be 
 - **Pause** halts at the current instruction  
 - **Reset** fully resets the simulator  
 
-![Pic Simulator GUI](images/PicSimulatorGUI.png)
+![Pic Simulator GUI](https://i.imgur.com/rzmAuN5.png)
 
 # Implementation
 
